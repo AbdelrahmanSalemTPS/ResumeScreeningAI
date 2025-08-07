@@ -1,0 +1,493 @@
+[2025-08-06 11:23:38 INF] Microsoft.Hosting.Lifetime :: Now listening on: https://localhost:7041
+[2025-08-06 11:23:38 INF] Microsoft.Hosting.Lifetime :: Now listening on: http://localhost:5186
+[2025-08-06 11:23:38 INF] Microsoft.Hosting.Lifetime :: Application started. Press Ctrl+C to shut down.
+[2025-08-06 11:23:38 INF] Microsoft.Hosting.Lifetime :: Hosting environment: Development
+[2025-08-06 11:23:38 INF] Microsoft.Hosting.Lifetime :: Content root path: C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger - null null
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger - 301 0 null 161.1105ms
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/index.html - null null
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/index.html - 200 null text/html;charset=utf-8 57.5418ms
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/swagger-ui.css - null null
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/swagger-ui-bundle.js - null null
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/swagger-ui-standalone-preset.js - null null
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16519 application/javascript; charset=utf-8 9.4557ms
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware :: Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware :: Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 49.9972ms
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/swagger-ui.css - 200 152034 text/css 57.7922ms
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware :: Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 67.0034ms
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 200.7521ms
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - null null
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 5.5652ms
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/favicon-32x32.png - null null
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware :: Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+[2025-08-06 11:23:39 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/favicon-32x32.png - 200 628 image/png 0.9114ms
+[2025-08-06 11:24:41 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 POST https://localhost:7041/Resume/analyze - multipart/form-data; boundary=----WebKitFormBoundaryWBIek3KuuBTZubnV 502527
+[2025-08-06 11:24:41 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 11:24:41 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Route matched with {action = "Analyze", controller = "Resume"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Analyze(System.String, System.Collections.Generic.List`1[Microsoft.AspNetCore.Http.IFormFile]) on controller ResumeScreeningAI.Controllers.ResumeController (ResumeScreeningAI).
+[2025-08-06 11:24:41 INF] ResumeScreeningAI.Controllers.ResumeController :: 🔍 Received 1 resumes for analysis.
+[2025-08-06 11:24:44 ERR] ResumeScreeningAI.Services.GptEvaluator :: ❌ GPT evaluation failed for file: Abdelrahman_Salem_Resume.pdf
+System.Net.Http.HttpRequestException: Error at completions (https://api.openai.com/v1/completions) with HTTP status code: TooManyRequests. Content: {
+    "error": {
+        "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+        "type": "insufficient_quota",
+        "param": null,
+        "code": "insufficient_quota"
+    }
+}
+
+   at OpenAI_API.EndpointBase.HttpRequestRaw(String url, HttpMethod verb, Object postData, Boolean streaming)
+   at OpenAI_API.EndpointBase.HttpRequest[T](String url, HttpMethod verb, Object postData)
+   at OpenAI_API.EndpointBase.HttpPost[T](String url, Object postData)
+   at OpenAI_API.Completions.CompletionEndpoint.CreateCompletionAsync(CompletionRequest request)
+   at ResumeScreeningAI.Services.GptEvaluator.EvaluateAsync(String resumeText, String jobDescription, String fileName) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Services\GptEvaluator.cs:line 52
+[2025-08-06 11:24:44 ERR] ResumeScreeningAI.Controllers.ResumeController :: ❌ An error occurred during resume analysis.
+System.Net.Http.HttpRequestException: Error at completions (https://api.openai.com/v1/completions) with HTTP status code: TooManyRequests. Content: {
+    "error": {
+        "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+        "type": "insufficient_quota",
+        "param": null,
+        "code": "insufficient_quota"
+    }
+}
+
+   at OpenAI_API.EndpointBase.HttpRequestRaw(String url, HttpMethod verb, Object postData, Boolean streaming)
+   at OpenAI_API.EndpointBase.HttpRequest[T](String url, HttpMethod verb, Object postData)
+   at OpenAI_API.EndpointBase.HttpPost[T](String url, Object postData)
+   at OpenAI_API.Completions.CompletionEndpoint.CreateCompletionAsync(CompletionRequest request)
+   at ResumeScreeningAI.Services.GptEvaluator.EvaluateAsync(String resumeText, String jobDescription, String fileName) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Services\GptEvaluator.cs:line 52
+   at ResumeScreeningAI.Controllers.ResumeController.Analyze(String jobDescription, List`1 resumes) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Controllers\ResumeController.cs:line 34
+[2025-08-06 11:24:44 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor :: Executing ObjectResult, writing value of type 'System.String'.
+[2025-08-06 11:24:44 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Executed action ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI) in 3569.8488ms
+[2025-08-06 11:24:44 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 11:24:44 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 POST https://localhost:7041/Resume/analyze - 500 null text/plain; charset=utf-8 3641.2076ms
+[2025-08-06 11:25:45 INF] Microsoft.Hosting.Lifetime :: Now listening on: https://localhost:7041
+[2025-08-06 11:25:45 INF] Microsoft.Hosting.Lifetime :: Now listening on: http://localhost:5186
+[2025-08-06 11:25:45 INF] Microsoft.Hosting.Lifetime :: Application started. Press Ctrl+C to shut down.
+[2025-08-06 11:25:45 INF] Microsoft.Hosting.Lifetime :: Hosting environment: Development
+[2025-08-06 11:25:45 INF] Microsoft.Hosting.Lifetime :: Content root path: C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI
+[2025-08-06 11:25:46 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/index.html - null null
+[2025-08-06 11:25:46 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/index.html - 200 null text/html;charset=utf-8 151.4978ms
+[2025-08-06 11:25:46 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+[2025-08-06 11:25:46 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16519 application/javascript; charset=utf-8 7.3508ms
+[2025-08-06 11:25:46 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+[2025-08-06 11:25:46 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.9627ms
+[2025-08-06 11:25:46 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - null null
+[2025-08-06 11:25:46 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.0673ms
+[2025-08-06 11:25:59 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 POST https://localhost:7041/Resume/analyze - multipart/form-data; boundary=----WebKitFormBoundarylBHBRTikUncUd5RH 502521
+[2025-08-06 11:25:59 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 11:25:59 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Route matched with {action = "Analyze", controller = "Resume"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Analyze(System.String, System.Collections.Generic.List`1[Microsoft.AspNetCore.Http.IFormFile]) on controller ResumeScreeningAI.Controllers.ResumeController (ResumeScreeningAI).
+[2025-08-06 11:25:59 INF] ResumeScreeningAI.Controllers.ResumeController :: 🔍 Received 1 resumes for analysis.
+[2025-08-06 11:26:01 ERR] ResumeScreeningAI.Services.GptEvaluator :: ❌ GPT evaluation failed for file: Abdelrahman_Salem_Resume.pdf
+System.Net.Http.HttpRequestException: Error at completions (https://api.openai.com/v1/completions) with HTTP status code: TooManyRequests. Content: {
+    "error": {
+        "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+        "type": "insufficient_quota",
+        "param": null,
+        "code": "insufficient_quota"
+    }
+}
+
+   at OpenAI_API.EndpointBase.HttpRequestRaw(String url, HttpMethod verb, Object postData, Boolean streaming)
+   at OpenAI_API.EndpointBase.HttpRequest[T](String url, HttpMethod verb, Object postData)
+   at OpenAI_API.EndpointBase.HttpPost[T](String url, Object postData)
+   at OpenAI_API.Completions.CompletionEndpoint.CreateCompletionAsync(CompletionRequest request)
+   at ResumeScreeningAI.Services.GptEvaluator.EvaluateAsync(String resumeText, String jobDescription, String fileName) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Services\GptEvaluator.cs:line 52
+[2025-08-06 11:26:01 ERR] ResumeScreeningAI.Controllers.ResumeController :: ❌ An error occurred during resume analysis.
+System.Net.Http.HttpRequestException: Error at completions (https://api.openai.com/v1/completions) with HTTP status code: TooManyRequests. Content: {
+    "error": {
+        "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+        "type": "insufficient_quota",
+        "param": null,
+        "code": "insufficient_quota"
+    }
+}
+
+   at OpenAI_API.EndpointBase.HttpRequestRaw(String url, HttpMethod verb, Object postData, Boolean streaming)
+   at OpenAI_API.EndpointBase.HttpRequest[T](String url, HttpMethod verb, Object postData)
+   at OpenAI_API.EndpointBase.HttpPost[T](String url, Object postData)
+   at OpenAI_API.Completions.CompletionEndpoint.CreateCompletionAsync(CompletionRequest request)
+   at ResumeScreeningAI.Services.GptEvaluator.EvaluateAsync(String resumeText, String jobDescription, String fileName) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Services\GptEvaluator.cs:line 52
+   at ResumeScreeningAI.Controllers.ResumeController.Analyze(String jobDescription, List`1 resumes) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Controllers\ResumeController.cs:line 34
+[2025-08-06 11:26:01 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor :: Executing ObjectResult, writing value of type 'System.String'.
+[2025-08-06 11:26:01 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Executed action ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI) in 1206.3764ms
+[2025-08-06 11:26:01 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 11:26:01 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 POST https://localhost:7041/Resume/analyze - 500 null text/plain; charset=utf-8 1234.3001ms
+[2025-08-06 11:38:06 INF] Microsoft.Hosting.Lifetime :: Now listening on: https://localhost:7041
+[2025-08-06 11:38:06 INF] Microsoft.Hosting.Lifetime :: Now listening on: http://localhost:5186
+[2025-08-06 11:38:06 INF] Microsoft.Hosting.Lifetime :: Application started. Press Ctrl+C to shut down.
+[2025-08-06 11:38:06 INF] Microsoft.Hosting.Lifetime :: Hosting environment: Development
+[2025-08-06 11:38:06 INF] Microsoft.Hosting.Lifetime :: Content root path: C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI
+[2025-08-06 11:38:06 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/index.html - null null
+[2025-08-06 11:38:06 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/index.html - 200 null text/html;charset=utf-8 139.5397ms
+[2025-08-06 11:38:07 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+[2025-08-06 11:38:07 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16519 application/javascript; charset=utf-8 4.9064ms
+[2025-08-06 11:38:07 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+[2025-08-06 11:38:07 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.5632ms
+[2025-08-06 11:38:07 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - null null
+[2025-08-06 11:38:07 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.5275ms
+[2025-08-06 11:38:36 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 POST https://localhost:7041/Resume/analyze - multipart/form-data; boundary=----WebKitFormBoundaryIk3atA890Qdo7U3y 502521
+[2025-08-06 11:38:36 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 11:38:36 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Route matched with {action = "Analyze", controller = "Resume"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Analyze(System.String, System.Collections.Generic.List`1[Microsoft.AspNetCore.Http.IFormFile]) on controller ResumeScreeningAI.Controllers.ResumeController (ResumeScreeningAI).
+[2025-08-06 11:38:36 INF] ResumeScreeningAI.Controllers.ResumeController :: 🔍 Received 1 resumes for analysis.
+[2025-08-06 11:38:37 WRN] ResumeScreeningAI.Services.GptEvaluator :: ⚠️ Rate limited or out of quota. Attempt 1/3. Waiting 5s...
+[2025-08-06 11:38:43 WRN] ResumeScreeningAI.Services.GptEvaluator :: ⚠️ Rate limited or out of quota. Attempt 2/3. Waiting 10s...
+[2025-08-06 11:38:53 WRN] ResumeScreeningAI.Services.GptEvaluator :: ⚠️ Rate limited or out of quota. Attempt 3/3. Waiting 20s...
+[2025-08-06 11:38:53 ERR] ResumeScreeningAI.Services.GptEvaluator :: ❌ OpenAI error after 3 retries
+System.Net.Http.HttpRequestException: Error at chat/completions (https://api.openai.com/v1/chat/completions) with HTTP status code: TooManyRequests. Content: {
+    "error": {
+        "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+        "type": "insufficient_quota",
+        "param": null,
+        "code": "insufficient_quota"
+    }
+}
+
+   at OpenAI_API.EndpointBase.HttpRequestRaw(String url, HttpMethod verb, Object postData, Boolean streaming)
+   at OpenAI_API.EndpointBase.HttpRequest[T](String url, HttpMethod verb, Object postData)
+   at OpenAI_API.EndpointBase.HttpPost[T](String url, Object postData)
+   at OpenAI_API.Chat.ChatEndpoint.CreateChatCompletionAsync(ChatRequest request)
+   at ResumeScreeningAI.Services.GptEvaluator.EvaluateAsync(String resumeText, String jobDescription, String fileName) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Services\GptEvaluator.cs:line 61
+[2025-08-06 11:38:54 ERR] ResumeScreeningAI.Controllers.ResumeController :: ❌ An error occurred during resume analysis.
+System.Net.Http.HttpRequestException: Error at chat/completions (https://api.openai.com/v1/chat/completions) with HTTP status code: TooManyRequests. Content: {
+    "error": {
+        "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+        "type": "insufficient_quota",
+        "param": null,
+        "code": "insufficient_quota"
+    }
+}
+
+   at OpenAI_API.EndpointBase.HttpRequestRaw(String url, HttpMethod verb, Object postData, Boolean streaming)
+   at OpenAI_API.EndpointBase.HttpRequest[T](String url, HttpMethod verb, Object postData)
+   at OpenAI_API.EndpointBase.HttpPost[T](String url, Object postData)
+   at OpenAI_API.Chat.ChatEndpoint.CreateChatCompletionAsync(ChatRequest request)
+   at ResumeScreeningAI.Services.GptEvaluator.EvaluateAsync(String resumeText, String jobDescription, String fileName) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Services\GptEvaluator.cs:line 61
+   at ResumeScreeningAI.Services.GptEvaluator.EvaluateAsync(String resumeText, String jobDescription, String fileName) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Services\GptEvaluator.cs:line 86
+   at ResumeScreeningAI.Controllers.ResumeController.Analyze(String jobDescription, List`1 resumes) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Controllers\ResumeController.cs:line 34
+[2025-08-06 11:38:54 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor :: Executing ObjectResult, writing value of type 'System.String'.
+[2025-08-06 11:38:54 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Executed action ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI) in 17902.89ms
+[2025-08-06 11:38:54 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 11:38:54 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 POST https://localhost:7041/Resume/analyze - 500 null text/plain; charset=utf-8 17938.367ms
+[2025-08-06 11:41:43 INF] Microsoft.Hosting.Lifetime :: Now listening on: https://localhost:7041
+[2025-08-06 11:41:43 INF] Microsoft.Hosting.Lifetime :: Now listening on: http://localhost:5186
+[2025-08-06 11:41:43 INF] Microsoft.Hosting.Lifetime :: Application started. Press Ctrl+C to shut down.
+[2025-08-06 11:41:43 INF] Microsoft.Hosting.Lifetime :: Hosting environment: Development
+[2025-08-06 11:41:43 INF] Microsoft.Hosting.Lifetime :: Content root path: C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI
+[2025-08-06 11:41:44 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/index.html - null null
+[2025-08-06 11:41:44 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/index.html - 200 null text/html;charset=utf-8 147.9373ms
+[2025-08-06 11:41:44 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+[2025-08-06 11:41:44 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16519 application/javascript; charset=utf-8 5.1122ms
+[2025-08-06 11:41:44 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+[2025-08-06 11:41:44 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 39.068ms
+[2025-08-06 11:41:45 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - null null
+[2025-08-06 11:41:45 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.5842ms
+[2025-08-06 11:42:05 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 POST https://localhost:7041/Resume/analyze - multipart/form-data; boundary=----WebKitFormBoundaryUs2CVtmBnfwBlLfw 502521
+[2025-08-06 11:42:05 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 11:42:05 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Route matched with {action = "Analyze", controller = "Resume"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Analyze(System.String, System.Collections.Generic.List`1[Microsoft.AspNetCore.Http.IFormFile]) on controller ResumeScreeningAI.Controllers.ResumeController (ResumeScreeningAI).
+[2025-08-06 11:42:05 INF] ResumeScreeningAI.Controllers.ResumeController :: 🔍 Received 1 resumes for analysis.
+[2025-08-06 11:42:06 WRN] ResumeScreeningAI.Services.GptEvaluator :: ⚠️ Rate limited or out of quota. Attempt 1/3. Waiting 5s...
+[2025-08-06 11:42:12 WRN] ResumeScreeningAI.Services.GptEvaluator :: ⚠️ Rate limited or out of quota. Attempt 2/3. Waiting 10s...
+[2025-08-06 11:42:23 WRN] ResumeScreeningAI.Services.GptEvaluator :: ⚠️ Rate limited or out of quota. Attempt 3/3. Waiting 20s...
+[2025-08-06 11:42:23 ERR] ResumeScreeningAI.Services.GptEvaluator :: ❌ OpenAI error after 3 retries
+System.Net.Http.HttpRequestException: Error at chat/completions (https://api.openai.com/v1/chat/completions) with HTTP status code: TooManyRequests. Content: {
+    "error": {
+        "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+        "type": "insufficient_quota",
+        "param": null,
+        "code": "insufficient_quota"
+    }
+}
+
+   at OpenAI_API.EndpointBase.HttpRequestRaw(String url, HttpMethod verb, Object postData, Boolean streaming)
+   at OpenAI_API.EndpointBase.HttpRequest[T](String url, HttpMethod verb, Object postData)
+   at OpenAI_API.EndpointBase.HttpPost[T](String url, Object postData)
+   at OpenAI_API.Chat.ChatEndpoint.CreateChatCompletionAsync(ChatRequest request)
+   at ResumeScreeningAI.Services.GptEvaluator.EvaluateAsync(String resumeText, String jobDescription, String fileName) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Services\GptEvaluator.cs:line 61
+[2025-08-06 11:42:23 ERR] ResumeScreeningAI.Controllers.ResumeController :: ❌ An error occurred during resume analysis.
+System.Net.Http.HttpRequestException: Error at chat/completions (https://api.openai.com/v1/chat/completions) with HTTP status code: TooManyRequests. Content: {
+    "error": {
+        "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.",
+        "type": "insufficient_quota",
+        "param": null,
+        "code": "insufficient_quota"
+    }
+}
+
+   at OpenAI_API.EndpointBase.HttpRequestRaw(String url, HttpMethod verb, Object postData, Boolean streaming)
+   at OpenAI_API.EndpointBase.HttpRequest[T](String url, HttpMethod verb, Object postData)
+   at OpenAI_API.EndpointBase.HttpPost[T](String url, Object postData)
+   at OpenAI_API.Chat.ChatEndpoint.CreateChatCompletionAsync(ChatRequest request)
+   at ResumeScreeningAI.Services.GptEvaluator.EvaluateAsync(String resumeText, String jobDescription, String fileName) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Services\GptEvaluator.cs:line 61
+   at ResumeScreeningAI.Services.GptEvaluator.EvaluateAsync(String resumeText, String jobDescription, String fileName) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Services\GptEvaluator.cs:line 100
+   at ResumeScreeningAI.Controllers.ResumeController.Analyze(String jobDescription, List`1 resumes) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Controllers\ResumeController.cs:line 34
+[2025-08-06 11:42:23 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor :: Executing ObjectResult, writing value of type 'System.String'.
+[2025-08-06 11:42:23 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Executed action ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI) in 17550.7857ms
+[2025-08-06 11:42:23 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 11:42:23 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 POST https://localhost:7041/Resume/analyze - 500 null text/plain; charset=utf-8 17584.0359ms
+[2025-08-06 11:52:15 INF] Microsoft.Hosting.Lifetime :: Now listening on: https://localhost:7041
+[2025-08-06 11:52:15 INF] Microsoft.Hosting.Lifetime :: Now listening on: http://localhost:5186
+[2025-08-06 11:52:15 INF] Microsoft.Hosting.Lifetime :: Application started. Press Ctrl+C to shut down.
+[2025-08-06 11:52:15 INF] Microsoft.Hosting.Lifetime :: Hosting environment: Development
+[2025-08-06 11:52:15 INF] Microsoft.Hosting.Lifetime :: Content root path: C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI
+[2025-08-06 11:52:15 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/index.html - null null
+[2025-08-06 11:52:15 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/index.html - 200 null text/html;charset=utf-8 128.1184ms
+[2025-08-06 11:52:15 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+[2025-08-06 11:52:15 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16519 application/javascript; charset=utf-8 5.572ms
+[2025-08-06 11:52:15 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+[2025-08-06 11:52:15 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.3797ms
+[2025-08-06 11:52:16 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - null null
+[2025-08-06 11:52:16 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.2783ms
+[2025-08-06 11:52:48 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 POST https://localhost:7041/Resume/analyze - multipart/form-data; boundary=----WebKitFormBoundaryMtW3M75S1cQgnh54 502521
+[2025-08-06 11:52:48 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 11:52:48 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Route matched with {action = "Analyze", controller = "Resume"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Analyze(System.String, System.Collections.Generic.List`1[Microsoft.AspNetCore.Http.IFormFile]) on controller ResumeScreeningAI.Controllers.ResumeController (ResumeScreeningAI).
+[2025-08-06 11:52:48 INF] ResumeScreeningAI.Controllers.ResumeController :: 🔍 Received 1 resumes for analysis.
+[2025-08-06 11:52:49 ERR] ResumeScreeningAI.Services.GroqEvaluator :: ❌ Groq API failed ("BadRequest"): {"error":{"message":"The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.","type":"invalid_request_error","code":"model_decommissioned"}}
+
+[2025-08-06 11:52:49 ERR] ResumeScreeningAI.Controllers.ResumeController :: ❌ An error occurred during resume analysis.
+System.InvalidOperationException: Groq API request failed.
+   at ResumeScreeningAI.Services.GroqEvaluator.EvaluateAsync(String resumeText, String jobDescription, String fileName) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Services\GroqEvaluator.cs:line 68
+   at ResumeScreeningAI.Controllers.ResumeController.Analyze(String jobDescription, List`1 resumes) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Controllers\ResumeController.cs:line 34
+[2025-08-06 11:52:49 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor :: Executing ObjectResult, writing value of type 'System.String'.
+[2025-08-06 11:52:49 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Executed action ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI) in 932.6473ms
+[2025-08-06 11:52:49 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 11:52:49 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 POST https://localhost:7041/Resume/analyze - 500 null text/plain; charset=utf-8 960.2448ms
+[2025-08-06 11:55:49 INF] Microsoft.Hosting.Lifetime :: Now listening on: https://localhost:7041
+[2025-08-06 11:55:49 INF] Microsoft.Hosting.Lifetime :: Now listening on: http://localhost:5186
+[2025-08-06 11:55:50 INF] Microsoft.Hosting.Lifetime :: Application started. Press Ctrl+C to shut down.
+[2025-08-06 11:55:50 INF] Microsoft.Hosting.Lifetime :: Hosting environment: Development
+[2025-08-06 11:55:50 INF] Microsoft.Hosting.Lifetime :: Content root path: C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI
+[2025-08-06 11:55:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/index.html - null null
+[2025-08-06 11:55:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/index.html - 200 null text/html;charset=utf-8 127.3759ms
+[2025-08-06 11:55:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+[2025-08-06 11:55:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16519 application/javascript; charset=utf-8 5.9011ms
+[2025-08-06 11:55:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+[2025-08-06 11:55:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 32.2481ms
+[2025-08-06 11:55:51 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - null null
+[2025-08-06 11:55:51 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 9.4576ms
+[2025-08-06 11:55:52 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 POST https://localhost:7041/Resume/analyze - multipart/form-data; boundary=----WebKitFormBoundarySg0NWOSyg1jAkSrg 502521
+[2025-08-06 11:55:52 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 11:55:52 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Route matched with {action = "Analyze", controller = "Resume"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Analyze(System.String, System.Collections.Generic.List`1[Microsoft.AspNetCore.Http.IFormFile]) on controller ResumeScreeningAI.Controllers.ResumeController (ResumeScreeningAI).
+[2025-08-06 11:55:53 INF] ResumeScreeningAI.Controllers.ResumeController :: 🔍 Received 1 resumes for analysis.
+[2025-08-06 11:55:55 ERR] ResumeScreeningAI.Services.GroqEvaluator :: ❌ Failed to parse Groq response for file Abdelrahman_Salem_Resume.pdf. Raw: Here is the evaluation of the candidate's resume:
+
+```
+{
+  "Score": 85,
+  "MatchedSkills": [".NET", "C#", "APIs", "Web Services", "database technologies", "unit tests", "CI/CD pipelines", "Agile methodologies"],
+  "MissingSkills": ["advanced knowledge of algorithms and data structures", "basic IT infrastructure knowledge"],
+  "Summary": "The candidate has a strong background in .NET development with 5+ years of experience, and has worked on various projects involving ASP.NET Core, Angular, and SQL Server. They have demonstrated leadership skills, having led development teams and mentored junior engineers. However, they may need to brush up on advanced algorithms and data structures, as well as basic IT infrastructure knowledge to fully meet the requirements of the Semi Senior .NET Developer role."
+}
+```
+
+The candidate's score is 85 because they have a strong background in .NET development, leadership skills, and experience with relevant technologies such as ASP.NET Core, Angular, and SQL Server. However, they may be lacking in advanced knowledge of algorithms and data structures, as well as basic IT infrastructure knowledge, which are required for the Semi Senior .NET Developer role.
+System.Text.Json.JsonException: 'H' is an invalid start of a value. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+ ---> System.Text.Json.JsonReaderException: 'H' is an invalid start of a value. LineNumber: 0 | BytePositionInLine: 0.
+   at System.Text.Json.ThrowHelper.ThrowJsonReaderException(Utf8JsonReader& json, ExceptionResource resource, Byte nextByte, ReadOnlySpan`1 bytes)
+   at System.Text.Json.Utf8JsonReader.ConsumeValue(Byte marker)
+   at System.Text.Json.Utf8JsonReader.ReadFirstToken(Byte first)
+   at System.Text.Json.Utf8JsonReader.ReadSingleSegment()
+   at System.Text.Json.Utf8JsonReader.Read()
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, T& value, JsonSerializerOptions options, ReadStack& state)
+   --- End of inner exception stack trace ---
+   at System.Text.Json.ThrowHelper.ReThrowWithPath(ReadStack& state, JsonReaderException ex)
+   at System.Text.Json.Serialization.JsonConverter`1.ReadCore(Utf8JsonReader& reader, T& value, JsonSerializerOptions options, ReadStack& state)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.Deserialize(Utf8JsonReader& reader, ReadStack& state)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 utf8Json, JsonTypeInfo`1 jsonTypeInfo, Nullable`1 actualByteCount)
+   at System.Text.Json.JsonSerializer.ReadFromSpan[TValue](ReadOnlySpan`1 json, JsonTypeInfo`1 jsonTypeInfo)
+   at System.Text.Json.JsonSerializer.Deserialize[TValue](String json, JsonSerializerOptions options)
+   at ResumeScreeningAI.Services.GroqEvaluator.EvaluateAsync(String resumeText, String jobDescription, String fileName) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Services\GroqEvaluator.cs:line 84
+[2025-08-06 11:55:55 ERR] ResumeScreeningAI.Controllers.ResumeController :: ❌ An error occurred during resume analysis.
+System.InvalidOperationException: Failed to parse AI response.
+   at ResumeScreeningAI.Services.GroqEvaluator.EvaluateAsync(String resumeText, String jobDescription, String fileName) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Services\GroqEvaluator.cs:line 90
+   at ResumeScreeningAI.Controllers.ResumeController.Analyze(String jobDescription, List`1 resumes) in C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\Controllers\ResumeController.cs:line 34
+[2025-08-06 11:55:55 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor :: Executing ObjectResult, writing value of type 'System.String'.
+[2025-08-06 11:55:55 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Executed action ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI) in 2124.5606ms
+[2025-08-06 11:55:55 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 11:55:55 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 POST https://localhost:7041/Resume/analyze - 500 null text/plain; charset=utf-8 2152.9486ms
+[2025-08-06 11:59:15 INF] Microsoft.Hosting.Lifetime :: Now listening on: https://localhost:7041
+[2025-08-06 11:59:15 INF] Microsoft.Hosting.Lifetime :: Now listening on: http://localhost:5186
+[2025-08-06 11:59:15 INF] Microsoft.Hosting.Lifetime :: Application started. Press Ctrl+C to shut down.
+[2025-08-06 11:59:15 INF] Microsoft.Hosting.Lifetime :: Hosting environment: Development
+[2025-08-06 11:59:15 INF] Microsoft.Hosting.Lifetime :: Content root path: C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI
+[2025-08-06 11:59:16 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/index.html - null null
+[2025-08-06 11:59:16 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/index.html - 200 null text/html;charset=utf-8 128.6679ms
+[2025-08-06 11:59:16 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+[2025-08-06 11:59:16 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16519 application/javascript; charset=utf-8 5.8656ms
+[2025-08-06 11:59:16 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+[2025-08-06 11:59:16 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.2349ms
+[2025-08-06 11:59:16 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - null null
+[2025-08-06 11:59:16 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.7189ms
+[2025-08-06 11:59:35 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 POST https://localhost:7041/Resume/analyze - multipart/form-data; boundary=----WebKitFormBoundaryOrcIE5GAllphHkal 502521
+[2025-08-06 11:59:35 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 11:59:35 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Route matched with {action = "Analyze", controller = "Resume"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Analyze(System.String, System.Collections.Generic.List`1[Microsoft.AspNetCore.Http.IFormFile]) on controller ResumeScreeningAI.Controllers.ResumeController (ResumeScreeningAI).
+[2025-08-06 11:59:35 INF] ResumeScreeningAI.Controllers.ResumeController :: 🔍 Received 1 resumes for analysis.
+[2025-08-06 11:59:37 INF] ResumeScreeningAI.Services.GroqEvaluator :: ✅ Resume evaluated successfully via Groq for: Abdelrahman_Salem_Resume.pdf
+[2025-08-06 11:59:37 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor :: Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ResumeScreeningAI.Models.ResumeAnalysisResult, ResumeScreeningAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2025-08-06 11:59:37 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Executed action ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI) in 2533.7478ms
+[2025-08-06 11:59:37 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 11:59:37 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 POST https://localhost:7041/Resume/analyze - 200 null application/json; charset=utf-8 2563.6496ms
+[2025-08-06 14:39:47 INF] Microsoft.Hosting.Lifetime :: Now listening on: https://localhost:7041
+[2025-08-06 14:39:47 INF] Microsoft.Hosting.Lifetime :: Now listening on: http://localhost:5186
+[2025-08-06 14:39:47 INF] Microsoft.Hosting.Lifetime :: Application started. Press Ctrl+C to shut down.
+[2025-08-06 14:39:47 INF] Microsoft.Hosting.Lifetime :: Hosting environment: Development
+[2025-08-06 14:39:47 INF] Microsoft.Hosting.Lifetime :: Content root path: C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI
+[2025-08-06 14:39:47 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/index.html - null null
+[2025-08-06 14:39:47 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/index.html - 200 null text/html;charset=utf-8 213.2208ms
+[2025-08-06 14:39:47 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+[2025-08-06 14:39:47 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16519 application/javascript; charset=utf-8 7.3978ms
+[2025-08-06 14:39:47 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+[2025-08-06 14:39:47 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 38.057ms
+[2025-08-06 14:39:48 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - null null
+[2025-08-06 14:39:48 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 11.6524ms
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/index.html - null null
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/index.html - 200 null text/html;charset=utf-8 9.6909ms
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/swagger-ui.css - null null
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/swagger-ui-bundle.js - null null
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/swagger-ui-standalone-preset.js - null null
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16519 application/javascript; charset=utf-8 2.1452ms
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 66.5552ms
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware :: Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware :: Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/swagger-ui.css - 200 152034 text/css 76.1584ms
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 75.2097ms
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware :: Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+[2025-08-06 14:51:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 87.7087ms
+[2025-08-06 14:51:11 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - null null
+[2025-08-06 14:51:11 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 5.3429ms
+[2025-08-06 14:51:11 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/favicon-32x32.png - null null
+[2025-08-06 14:51:11 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware :: Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+[2025-08-06 14:51:11 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/favicon-32x32.png - 200 628 image/png 0.6801ms
+[2025-08-06 14:51:29 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 POST https://localhost:7041/Resume/analyze - multipart/form-data; boundary=----WebKitFormBoundarykpseNSDuloBLWmIQ 351
+[2025-08-06 14:51:29 INF] Microsoft.AspNetCore.Cors.Infrastructure.CorsService :: CORS policy execution successful.
+[2025-08-06 14:51:29 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 14:51:29 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Route matched with {action = "Analyze", controller = "Resume"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Analyze(System.String, System.Collections.Generic.List`1[Microsoft.AspNetCore.Http.IFormFile]) on controller ResumeScreeningAI.Controllers.ResumeController (ResumeScreeningAI).
+[2025-08-06 14:51:29 INF] ResumeScreeningAI.Controllers.ResumeController :: 🔍 Received 0 resumes for analysis.
+[2025-08-06 14:51:29 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor :: Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ResumeScreeningAI.Models.ResumeAnalysisResult, ResumeScreeningAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2025-08-06 14:51:29 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Executed action ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI) in 42.594ms
+[2025-08-06 14:51:29 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 14:51:29 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 POST https://localhost:7041/Resume/analyze - 200 null application/json; charset=utf-8 80.7569ms
+[2025-08-06 14:51:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 POST https://localhost:7041/Resume/analyze - multipart/form-data; boundary=----WebKitFormBoundaryOITxSVN175EIO3hA 502572
+[2025-08-06 14:51:50 INF] Microsoft.AspNetCore.Cors.Infrastructure.CorsService :: CORS policy execution successful.
+[2025-08-06 14:51:50 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 14:51:50 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Route matched with {action = "Analyze", controller = "Resume"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Analyze(System.String, System.Collections.Generic.List`1[Microsoft.AspNetCore.Http.IFormFile]) on controller ResumeScreeningAI.Controllers.ResumeController (ResumeScreeningAI).
+[2025-08-06 14:51:50 INF] ResumeScreeningAI.Controllers.ResumeController :: 🔍 Received 1 resumes for analysis.
+[2025-08-06 14:51:52 INF] ResumeScreeningAI.Services.GroqEvaluator :: ✅ Resume evaluated successfully via Groq for: Abdelrahman_Salem_Resume.pdf
+[2025-08-06 14:51:52 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor :: Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ResumeScreeningAI.Models.ResumeAnalysisResult, ResumeScreeningAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2025-08-06 14:51:52 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Executed action ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI) in 2284.4331ms
+[2025-08-06 14:51:52 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 14:51:52 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 POST https://localhost:7041/Resume/analyze - 200 null application/json; charset=utf-8 2297.1509ms
+[2025-08-06 14:58:47 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 POST https://localhost:7041/Resume/analyze - multipart/form-data; boundary=----WebKitFormBoundary7zGOBGT2nB8EMTHA 502572
+[2025-08-06 14:58:47 INF] Microsoft.AspNetCore.Cors.Infrastructure.CorsService :: CORS policy execution successful.
+[2025-08-06 14:58:47 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 14:58:47 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Route matched with {action = "Analyze", controller = "Resume"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Analyze(System.String, System.Collections.Generic.List`1[Microsoft.AspNetCore.Http.IFormFile]) on controller ResumeScreeningAI.Controllers.ResumeController (ResumeScreeningAI).
+[2025-08-06 14:58:47 INF] ResumeScreeningAI.Controllers.ResumeController :: 🔍 Received 1 resumes for analysis.
+[2025-08-06 14:58:49 INF] ResumeScreeningAI.Services.GroqEvaluator :: ✅ Resume evaluated successfully via Groq for: Abdelrahman_Salem_Resume.pdf
+[2025-08-06 14:58:49 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor :: Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ResumeScreeningAI.Models.ResumeAnalysisResult, ResumeScreeningAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2025-08-06 14:58:49 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Executed action ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI) in 1741.9217ms
+[2025-08-06 14:58:49 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 14:58:49 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 POST https://localhost:7041/Resume/analyze - 200 null application/json; charset=utf-8 1747.6126ms
+[2025-08-06 14:59:19 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 POST https://localhost:7041/Resume/analyze - multipart/form-data; boundary=----WebKitFormBoundaryqVJdB6nQz5Zggkv5 501849
+[2025-08-06 14:59:19 INF] Microsoft.AspNetCore.Cors.Infrastructure.CorsService :: CORS policy execution successful.
+[2025-08-06 14:59:19 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 14:59:19 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Route matched with {action = "Analyze", controller = "Resume"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Analyze(System.String, System.Collections.Generic.List`1[Microsoft.AspNetCore.Http.IFormFile]) on controller ResumeScreeningAI.Controllers.ResumeController (ResumeScreeningAI).
+[2025-08-06 14:59:19 INF] ResumeScreeningAI.Controllers.ResumeController :: 🔍 Received 1 resumes for analysis.
+[2025-08-06 14:59:21 INF] ResumeScreeningAI.Services.GroqEvaluator :: ✅ Resume evaluated successfully via Groq for: Abdelrahman_Salem_Resume.pdf
+[2025-08-06 14:59:21 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor :: Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ResumeScreeningAI.Models.ResumeAnalysisResult, ResumeScreeningAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2025-08-06 14:59:21 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Executed action ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI) in 1587.6601ms
+[2025-08-06 14:59:21 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 14:59:21 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 POST https://localhost:7041/Resume/analyze - 200 null application/json; charset=utf-8 1595.0351ms
+[2025-08-06 15:28:49 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 POST https://localhost:7041/Resume/analyze - multipart/form-data; boundary=----WebKitFormBoundarysHJDBJxgOpyTgSVY 501851
+[2025-08-06 15:28:49 INF] Microsoft.AspNetCore.Cors.Infrastructure.CorsService :: CORS policy execution successful.
+[2025-08-06 15:28:49 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 15:28:49 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Route matched with {action = "Analyze", controller = "Resume"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Analyze(System.String, System.Collections.Generic.List`1[Microsoft.AspNetCore.Http.IFormFile]) on controller ResumeScreeningAI.Controllers.ResumeController (ResumeScreeningAI).
+[2025-08-06 15:28:49 INF] ResumeScreeningAI.Controllers.ResumeController :: 🔍 Received 1 resumes for analysis.
+[2025-08-06 15:28:51 INF] ResumeScreeningAI.Services.GroqEvaluator :: ✅ Resume evaluated successfully via Groq for: Abdelrahman_Salem_Resume-1.pdf
+[2025-08-06 15:28:51 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor :: Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ResumeScreeningAI.Models.ResumeAnalysisResult, ResumeScreeningAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2025-08-06 15:28:51 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Executed action ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI) in 1753.2884ms
+[2025-08-06 15:28:51 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 15:28:51 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 POST https://localhost:7041/Resume/analyze - 200 null application/json; charset=utf-8 1759.7986ms
+[2025-08-06 15:38:49 INF] Microsoft.Hosting.Lifetime :: Now listening on: https://localhost:7041
+[2025-08-06 15:38:49 INF] Microsoft.Hosting.Lifetime :: Now listening on: http://localhost:5186
+[2025-08-06 15:38:49 INF] Microsoft.Hosting.Lifetime :: Application started. Press Ctrl+C to shut down.
+[2025-08-06 15:38:49 INF] Microsoft.Hosting.Lifetime :: Hosting environment: Development
+[2025-08-06 15:38:49 INF] Microsoft.Hosting.Lifetime :: Content root path: C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI
+[2025-08-06 15:38:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger - null null
+[2025-08-06 15:38:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger - 301 0 null 116.7989ms
+[2025-08-06 15:38:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/index.html - null null
+[2025-08-06 15:38:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/index.html - 200 null text/html;charset=utf-8 45.6571ms
+[2025-08-06 15:38:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+[2025-08-06 15:38:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16519 application/javascript; charset=utf-8 6.3969ms
+[2025-08-06 15:38:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+[2025-08-06 15:38:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 41.8291ms
+[2025-08-06 15:38:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - null null
+[2025-08-06 15:38:50 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 14.7271ms
+[2025-08-06 15:39:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/ - null null
+[2025-08-06 15:39:10 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'Fallback {*path:nonfile}'
+[2025-08-06 15:39:10 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'Fallback {*path:nonfile}'
+[2025-08-06 15:39:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/index.html - 404 0 null 15.6376ms
+[2025-08-06 15:39:10 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7041/index.html, Response status code: 404
+[2025-08-06 15:40:57 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/index.html - null null
+[2025-08-06 15:40:57 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_framework/clear-browser-cache - null null
+[2025-08-06 15:40:57 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_framework/clear-browser-cache - 200 0 null 0.8661ms
+[2025-08-06 15:40:57 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/index.html - 200 null text/html;charset=utf-8 56.388ms
+[2025-08-06 15:40:57 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+[2025-08-06 15:40:57 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+[2025-08-06 15:40:57 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16519 application/javascript; charset=utf-8 4.195ms
+[2025-08-06 15:40:57 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 32.6405ms
+[2025-08-06 15:40:57 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - null null
+[2025-08-06 15:40:57 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 2.1839ms
+[2025-08-06 15:40:57 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/favicon-32x32.png - null null
+[2025-08-06 15:40:57 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware :: Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+[2025-08-06 15:40:57 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/favicon-32x32.png - 200 628 image/png 7.5964ms
+[2025-08-06 15:41:04 INF] Microsoft.Hosting.Lifetime :: Now listening on: https://localhost:7041
+[2025-08-06 15:41:04 INF] Microsoft.Hosting.Lifetime :: Now listening on: http://localhost:5186
+[2025-08-06 15:41:04 INF] Microsoft.Hosting.Lifetime :: Application started. Press Ctrl+C to shut down.
+[2025-08-06 15:41:04 INF] Microsoft.Hosting.Lifetime :: Hosting environment: Development
+[2025-08-06 15:41:04 INF] Microsoft.Hosting.Lifetime :: Content root path: C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI
+[2025-08-06 15:41:05 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger - null null
+[2025-08-06 15:41:05 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger - 301 0 null 112.1564ms
+[2025-08-06 15:41:05 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/index.html - null null
+[2025-08-06 15:41:05 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/index.html - 200 null text/html;charset=utf-8 46.361ms
+[2025-08-06 15:41:05 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+[2025-08-06 15:41:05 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+[2025-08-06 15:41:05 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16519 application/javascript; charset=utf-8 9.2213ms
+[2025-08-06 15:41:05 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 47.5772ms
+[2025-08-06 15:41:05 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - null null
+[2025-08-06 15:41:05 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.8852ms
+[2025-08-06 15:41:11 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/ - null null
+[2025-08-06 15:41:11 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'Fallback {*path:nonfile}'
+[2025-08-06 15:41:11 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware :: Sending file. Request path: '/index.html'. Physical path: 'C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\wwwroot\index.html'
+[2025-08-06 15:41:11 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'Fallback {*path:nonfile}'
+[2025-08-06 15:41:11 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/index.html - 200 null text/html 59.8614ms
+[2025-08-06 15:41:11 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/polyfills-B6TNHZQ6.js - null null
+[2025-08-06 15:41:11 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/main-ITBMBMIB.js - null null
+[2025-08-06 15:41:11 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+[2025-08-06 15:41:11 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16519 application/javascript; charset=utf-8 1.7883ms
+[2025-08-06 15:41:11 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/styles-DTTV3AOM.css - null null
+[2025-08-06 15:41:11 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+[2025-08-06 15:41:12 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware :: Sending file. Request path: '/styles-DTTV3AOM.css'. Physical path: 'C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\wwwroot\styles-DTTV3AOM.css'
+[2025-08-06 15:41:12 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/styles-DTTV3AOM.css - 200 8100 text/css 20.5934ms
+[2025-08-06 15:41:12 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 28.3506ms
+[2025-08-06 15:41:12 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware :: Sending file. Request path: '/polyfills-B6TNHZQ6.js'. Physical path: 'C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\wwwroot\polyfills-B6TNHZQ6.js'
+[2025-08-06 15:41:12 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/polyfills-B6TNHZQ6.js - 200 34579 text/javascript 49.5024ms
+[2025-08-06 15:41:12 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware :: Sending file. Request path: '/main-ITBMBMIB.js'. Physical path: 'C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\wwwroot\main-ITBMBMIB.js'
+[2025-08-06 15:41:12 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/main-ITBMBMIB.js - 200 532226 text/javascript 154.2096ms
+[2025-08-06 15:41:12 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 GET https://localhost:7041/favicon.ico - null null
+[2025-08-06 15:41:12 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware :: Sending file. Request path: '/favicon.ico'. Physical path: 'C:\Users\EGYPT_LAPTOP\source\repos\ResumeScreeningAI\ResumeScreeningAI\wwwroot\favicon.ico'
+[2025-08-06 15:41:12 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 GET https://localhost:7041/favicon.ico - 200 15086 image/x-icon 15.668ms
+[2025-08-06 15:41:23 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request starting HTTP/2 POST https://localhost:7041/Resume/analyze - multipart/form-data; boundary=----WebKitFormBoundaryYbctB9pV9B0fHXzi 501851
+[2025-08-06 15:41:23 INF] Microsoft.AspNetCore.Cors.Infrastructure.CorsService :: CORS policy execution successful.
+[2025-08-06 15:41:23 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executing endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 15:41:23 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Route matched with {action = "Analyze", controller = "Resume"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Analyze(System.String, System.Collections.Generic.List`1[Microsoft.AspNetCore.Http.IFormFile]) on controller ResumeScreeningAI.Controllers.ResumeController (ResumeScreeningAI).
+[2025-08-06 15:41:23 INF] ResumeScreeningAI.Controllers.ResumeController :: 🔍 Received 1 resumes for analysis.
+[2025-08-06 15:41:26 INF] ResumeScreeningAI.Services.GroqEvaluator :: ✅ Resume evaluated successfully via Groq for: Abdelrahman_Salem_Resume-1.pdf
+[2025-08-06 15:41:26 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor :: Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[ResumeScreeningAI.Models.ResumeAnalysisResult, ResumeScreeningAI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2025-08-06 15:41:26 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker :: Executed action ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI) in 2236.2324ms
+[2025-08-06 15:41:26 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware :: Executed endpoint 'ResumeScreeningAI.Controllers.ResumeController.Analyze (ResumeScreeningAI)'
+[2025-08-06 15:41:26 INF] Microsoft.AspNetCore.Hosting.Diagnostics :: Request finished HTTP/2 POST https://localhost:7041/Resume/analyze - 200 null application/json; charset=utf-8 2264.0356ms

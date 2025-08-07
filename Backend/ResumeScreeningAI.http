@@ -1,0 +1,6 @@
+@ResumeScreeningAI_HostAddress = http://localhost:5186
+
+GET {{ResumeScreeningAI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
