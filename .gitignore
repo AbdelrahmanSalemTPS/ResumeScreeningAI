@@ -40,3 +40,23 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# Ignore build/output
+bin/
+obj/
+dist/
+node_modules/
+
+# VS Code and Rider
+.vscode/
+.idea/
+
+# Environment
+.env
+*.user
+*.suo
+
+# Angular
+Frontend/.angular
+Frontend/.output
+Frontend/dist/
